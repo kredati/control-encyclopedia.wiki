@@ -20,7 +20,7 @@ I’ll touch on a few categorical ideas in this essay, such as gamification, gri
 
 Everything is already a game. The economic system is simply one branch of the game of life. This obtuse truism only becomes more painfully obvious the deeper we fall down the neoliberal rabbit hole at this juncture in late-stage capitalism. There are many examples of _gamification_ in contemporary society, such as the cleverly designed online classrooms rooted in the culture of Massively Multiplayer Online Role Playing Games (MMORPGs), or horridly faux-playful office culture of exercise balls fronting as chairs, incessant annoying ping-ponging, unlimited snacks, and optional team outings to trampoline dodgeball. However, gamification more often than not refers to digital software or apps that take work or work-like tasks, and use game mechanics to overlay a challenge-and-reward loop to implement a sense of play as familiar from videogames. Increasingly, social media and dating apps take on similar qualities.
 
-One of my favourite examples of a dystopian gamified but not-so-far-off from our own future is the _Black Mirror_ episode “Nose Dive.” It takes place in a world where every single interaction corresponds with the real-time rating of a friend or stranger via social media, and features the fall from grace of the protagonist from an approval rating of 4.2 to an eventual ranking of 0.
+One of my favourite examples of a dystopian gamified but not-so-far-off from our own future is the _Black Mirror_ episode “Nosedive.” It takes place in a world where every single interaction corresponds with the real-time rating of a friend or stranger via social media, and features the fall from grace of the protagonist from an approval rating of 4.2 to an eventual ranking of 0.
 
 In his essay “Gamification and Other Forms of Play,” Patrick Jagoda states that “gamification, a term that derives from behavioural economics, refers to the use of game mechanics in traditionally non-game activities” (114). His own suggested definition, however, “names a condition of seepage through which game mechanics and objectives come to constitute the work, leisure, thought patterns, affects, and social relations of the overdeveloped world—that is, the very ways that a privileged population […] interfaces with the real” (116).
 
@@ -99,3 +99,6 @@ Jagoda has stated that, “while the repetition and competition inherent in gami
 I do not believe that independent games can change the world, but I hope that as an industry, and as artistic communities, we can engage other humans in meaningful, playful interactions, and hopefully make the world a better place in the process.
 
 ### Works Cited
+
+Foucault, Michel. _The Birth of Biopolitics: Lectures at the Collège de France, 1978-1979_. Picador, 2010. Print.
+
