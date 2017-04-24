@@ -14,7 +14,7 @@ d.) “a limiting rule that changes nothing in the course of the game itself, bu
 
 Starting from this Foucaultian viewpoint of the economic game, I’d like to draw a line through the subject of power to discuss contemporary games (focusing on videogames) and play (in both the traditional sense of the word, and the nature by which both the videogames industry and the modern workplace have coopted the form). Rather than arguing for any one particular point, this work will take the form of a encyclopaedic entry, however, obviously avoiding the false notion of objectivity, as I think that a part of what makes this research interesting is my own perspective as an independent game developer.
 
-I’ll touch on a few categorical ideas in this essay, such as gamification, grinding, and virtual economies, as well as folk games and physical play. I’ll also speak to the independent game industry’s unique conflation of work and play in the production of digital videogames.
+I’ll touch on a few categorical ideas in this essay, such as gamification, grinding, and virtual economies, as well as metagaming. I’ll also speak to the independent game industry’s unique conflation of work and play in the production of digital videogames.
 
 ## Gamification
 
