@@ -2,7 +2,7 @@ Alicia Contestabile
 ***
 In _The Birth of Biopolitics_, Foucault conceives of the economy under neoliberalism as a game. Perhaps speaking in 1979, the rules of the game that Foucault perceived seemed to him as merely an inevitable end game. Reading his words in 2017, what he describes as “a safety clause for the player” sounds a lot like the concept of basic income that’s currently in vogue, and honestly sounds a bit like an unimaginable utopian dream in comparison to the dystopian apocalyptic videogames that dominate the industry these days, and which seem by contrast, more in line with the current trajectory according to our modern state of affairs (202).
 
-In Foucault’s _economic game_, we might believe the dungeon master or the Monopoly banker, are of course, the state. However, this metaphor doesn’t quite work. When we think of games, we might think of digital software or programs, or physical board games or toys. But before the games industry started capitalizing on play as a form of consumerism, games were nothing more than a set of rules for play. 
+In Foucault’s _economic game_, we might believe the dungeon master or the _Monopoly_ banker, are of course, the state. However, this metaphor doesn’t quite work. When we think of games, we might think of digital software or programs, or physical board games or toys. But before the games industry started capitalizing on play as a form of consumerism, games were nothing more than a set of rules for play. 
 
 The rules for Foucault’s _economic game_ are as follows:
 
