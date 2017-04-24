@@ -100,5 +100,16 @@ I do not believe that independent games can change the world, but I hope that as
 
 ### Works Cited
 
+_Black Mirror_. Dir. Joe Wright. Netflix, 21 Oct. 2016. Web.
+
+Bogost, Ian. “Gamification Is Bullshit.” _The Atlantic_. Atlantic Media Company, 09 Aug. 2011. Web. Apr. 2017.
+
+Boluk, Stephanie, and Patrick LeMieux. _Metagaming: playing, competing, spectating, cheating, trading, making, and breaking videogames_. Minneapolis: University of Minnesota Press, 2017. Print.
+
+Couture, Joel. “Road to the IGF: David Kanaga's Oikospiel, Book I.” _Gamasutra: The Art & Business of Making Games_. 22 Feb. 2017. Web. Apr. 2017.
+
 Foucault, Michel. _The Birth of Biopolitics: Lectures at the Collège de France, 1978-1979_. Picador, 2010. Print.
 
+Golumbia, David. “Games Without Play.” New Literary History 40.1 (2009): 179-204.
+
+Jagoda, Patrick. “Gamification and Other Forms of Play.” Boundary 2 40.2 (2013): 113-44.
