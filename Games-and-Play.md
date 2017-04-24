@@ -18,9 +18,9 @@ Starting from this Foucaultian viewpoint of the economic game, I’d like to dra
 
 I’ll touch on a few categorical ideas in this essay, such as gamification, grinding, and virtual economies, as well as folk games and physical play. I’ll also speak to the independent game industry’s unique conflation of work and play in the production of digital videogames.
 
-# Gamification
+## Gamification
 
-Everything is already a game. The economic system is simply one branch of the game of life. This obtuse truism only becomes more painfully obvious the deeper we fall down the neoliberal rabbit hole at this juncture in late-stage capitalism. There are many examples of gamification in contemporary society, such as the cleverly designed online classrooms rooted in the culture of Massively Multiplayer Online Role Playing Games (MMORPGs), or horridly faux-playful office culture of exercise balls fronting as chairs, incessant annoying ping-ponging, unlimited snacks, and optional team outings to trampoline dodgeball (which I’ll come back to when I write about “work as play”). However, gamification more often than not refers to digital software or apps that take work or work-like tasks, and use game mechanics to overlay a challenge-and-reward loop to implement a sense of play as familiar from videogames. Increasingly, social media and dating apps take on similar qualities.
+Everything is already a game. The economic system is simply one branch of the game of life. This obtuse truism only becomes more painfully obvious the deeper we fall down the neoliberal rabbit hole at this juncture in late-stage capitalism. There are many examples of _gamification_ in contemporary society, such as the cleverly designed online classrooms rooted in the culture of Massively Multiplayer Online Role Playing Games (MMORPGs), or horridly faux-playful office culture of exercise balls fronting as chairs, incessant annoying ping-ponging, unlimited snacks, and optional team outings to trampoline dodgeball. However, gamification more often than not refers to digital software or apps that take work or work-like tasks, and use game mechanics to overlay a challenge-and-reward loop to implement a sense of play as familiar from videogames. Increasingly, social media and dating apps take on similar qualities.
 
 One of my favourite examples of a dystopian gamified but not-so-far-off from our own future is the Black Mirror episode “Nose Dive.” It takes place in a world where every single interaction corresponds with the real-time rating of a friend or stranger via social media, and features the fall from grace of the protagonist from an approval rating of 4.2 to an eventual ranking of 0.
 
@@ -32,7 +32,7 @@ Bogost also directs us to the mechanics implied by -ification, which “involves
 
 Gamification perfectly suits neoliberalism’s rule. For many folks living their lives hand to mouth, the feedback loop provided by gamification is the closest thing to a straight shot of dopamine from a satisfying day’s work in late-stage capitalism. When work is nonexistent or leaves you with a sense of existential dread, daily life is nothing more than a grind. Jagoda states that “gamified apps enclose different forms of training, labor, and behaviour modification within a game-like form” (121). Gamification of work and conflation of work with play are the way of neoliberalism: if work is fun like playing, then we’ll always want to work, and we won’t need to be paid, because the reward is the feedback loop provided by the gamified work environment.
 
-# Grinding
+## Grinding
 
 The act of grinding can take on many meanings in an abstract sense. There’s the racy colloquial form that might come to mind when thinking about ‘play’ in its most physical sense. But here I’d like to pay close attention to the interesting juxtaposition between “grinding” as a technical term used to describe a specific mode of play in relation to videogames, as well as the least sexy and most typically used form relating to the “grind” of daily work.
 
@@ -50,16 +50,17 @@ In his essay “Games Without Play,” David Golumbia iterates this point about 
 
 It is that same feeling of satisfaction gained from checking something off of your to-do list as it is to level-up in an RPG, and the busy work of data entry or administrative work might actually be quite similar to the nature of the click-to-complete leveling-up of videogames. As Golumbia writes, “it is the digitally-certain sense of having completed a task in a closed way has become heightened and magnified by the binary nature of computers” (191).
 
-# Virtual Economies 
+## Virtual Economies 
 
 In addition to grinding, potentially as a subcategory of such, the gameplay actions of “farming” and “mining” are other real-world metaphorical activities that take place in such games. These terms can refer to the literal in-game actions of both farming and mining, but the term “farming” takes on duplicitous meaning of an actual real-world job enacted in-game. There are players, referred to as farmers, who are paid to play MMORPGs. These players “power-level” (quickly and efficiently levelling characters from level 0 to the maximum level cap, frequently level 60, but up to 100, or more) characters for profit. Many times these players work for companies that then sell these high-level characters and all of their equipment, spells, skills, et cetera. to other players for real-world currency. They clock in to work as anyone else would to a regular day job. 
 
 By one estimation, as given by Golumbia in 2009, a maximum level character could be bought for approximately $250 USD. It could take at least five full twenty-four-hour days (120 hours) to level that character, which is around three full weeks of work, for well under the minimum wage. Drawing from Julian Dibbell, he states that farmers earn something like thirty-cents an hour, working twelve-hour days, seven days a week (197). It is no surprise then, that another name for gold farming or mining is the “virtual sweatshop.” 
 
 While this type of work seems to be more of a phenomenon in eastern countries or leaner economies generally, Edward Castronova, writing in “Virtual Economies,” posits that in the future, Western societies and richer economies with increasingly unequal distribution of wealth will also see a rise of playing videogames as job (Castronova). However, this has already been happening in one sense with the rise of YouTube Let’s Plays (players record and upload gameplay footage with voiceover commentary) and Twitch.tv live-streams (live broadcasts of gameplay footage) and the ability to monetize such endeavours via ad revenue or sponsorships. Gaming for financial gain has also become a possibility through the world of e-sports, that of professional videogame playing in tournaments and championships for prize winnings. 
-Metagaming
 
-In their new book aptly titled Metagaming, Stephanie Boluk and Patrick Lemieux discuss metagames as games that are about and take place around games. Metagames have an interesting place in a discussion about power and play. Many metagames are the types of games that emerge when players attempt to break the rules of the game as programmed by the developer. Players that engage in metagaming are refusing to be subject to the rulebook.
+## Metagaming
+
+In their new book aptly titled _Metagaming_, Stephanie Boluk and Patrick Lemieux discuss _metagames_ as games that are about and take place around games. Metagames have an interesting place in a discussion about power and play. Many metagames are the types of games that emerge when players attempt to break the rules of the game as programmed by the developer. Players that engage in metagaming are refusing to be subject to the rulebook.
 
 In a way, the act of gold farming can be seen as an unintended interaction with the software as it was developed. It is a metagame that deals in real-world currency. While this is not necessarily encouraged by the developers, and actively discouraged, other forms of metagaming, have been seen as much more neutral, such as streaming, and even sometimes supported in the case of popular e-sports. 
 
@@ -67,11 +68,11 @@ In free-to-play games, the term “whale” refers to the extremely small percen
 
 Boluk and Lemieux write, “If the greatest trick the games industry ever pulled was convincing the world that videogames were games in the first place, then these meta games peek behind the curtain, unmask the magician, and spoil the illusion in the process of inventing new ways to play with loaded dice, fake coins, trick decks, and magic cards” (Boluk).
 
-# Industry
+## Industry
 
 While all of the subjects I’ve touched on so far are about actual, metaphorical, and meta- games, I’d like to turn my attention to the videogames industry as an agent of capitalism.
 
-In an interview with Gamasutra, David Kanaga talks about his experimental game Oikospiel, Book I that was the winner of the Independent Game Festival’s Nuovo Award for 2017. In the interview, David is asked about development the tools that he used to create the game, he replied with a specific list of tools to which he added, “money” (Couture).
+In an interview with Gamasutra, David Kanaga talks about his experimental game _Oikospiel, Book I_ that was the winner of the Independent Game Festival’s Nuovo Award for 2017. In the interview, David is asked about development the tools that he used to create the game, he replied with a specific list of tools to which he added, “money” (Couture).
 
 The ability to succeed in this field, potentially mores than other creative industries, seems to rely on the ability to float your practice financially. Especially in independent games. The majority of success stories are of young white men who developed their art or game-making practice while living at home with parents.
 
@@ -98,3 +99,5 @@ However dismal this all seems manifested in such a collected and condensed form,
 Jagoda has stated that, “while the repetition and competition inherent in gamified designs [...] correspond with some of the most pernicious aspects of advanced capitalism, digital games have also demonstrated significant potential as an art form that helps us process and engage a world increasingly informed by new media technologies” (116-117).
 
 I do not believe that independent games can change the world, but I hope that as an industry, and as artistic communities, we can engage other humans in meaningful, playful interactions, and hopefully make the world a better place in the process.
+
+### Works Cited
